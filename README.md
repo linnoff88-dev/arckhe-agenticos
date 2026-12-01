@@ -1,8 +1,8 @@
-﻿# Agentic OS â€” O Sistema Operacional do Trabalho com IA
+# Agentic OS â€” O Sistema Operacional do Trabalho com IA
 
 > Enquanto todo mundo ensina Claude Code como ferramenta, este curso ensina Claude Code, Codex e os agentes do futuro como **sistema operacional**.
 
-Curso pÃºblico gratuito do INEMA.CLUB. Do caos das ferramentas Ã  arquitetura de agentes â€” alinhado com Karpathy (Software 3.0), Anthropic (Building Effective Agents, Context Engineering), MCP e A2A.
+Curso pÃºblico gratuito do ARCKHÉ. Do caos das ferramentas Ã  arquitetura de agentes â€” alinhado com Karpathy (Software 3.0), Anthropic (Building Effective Agents, Context Engineering), MCP e A2A.
 
 ## A tese
 
@@ -28,7 +28,7 @@ Curso pÃºblico gratuito do INEMA.CLUB. Do caos das ferramentas Ã  arquitetur
 
 ## Como acessar
 
-Site: <https://inematds.github.io/agenticos/> *(GitHub Pages)*
+Site: <https://linnoff88-dev.github.io/arckhe-agenticos/> *(GitHub Pages)*
 Comunidade: <https://inema.vip>
 
 ## Estrutura
@@ -59,8 +59,8 @@ ConteÃºdo aberto para estudo. Imagens prÃ³prias â€” uso comercial sob c
 
 ---
 
-INEMA.CLUB Â· 2026
+ARCKHÉ Â· 2026
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ
