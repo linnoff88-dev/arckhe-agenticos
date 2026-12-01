@@ -58,7 +58,7 @@ Sete ângulos que ninguém no mercado BR está vendendo ainda:
 
 (Alternativa para SEO: "Claude Code Agentic OS")
 
-### Trilhas (6 trilhas mapeadas para as cores INEMA.CLUB)
+### Trilhas (6 trilhas mapeadas para as cores ARCKHÉ AI)
 
 - **T1 — Fundamentos do Agentic OS** (emerald) — a tese, a filosofia, o futuro
 - **T2 — Camada de Identidade** (blue) — CLAUDE.md, AGENTS.md, regras, escopo
@@ -136,7 +136,7 @@ Entrega final mínima: relatório semanal automático rodando.
 
 ## 5. Estrutura técnica do site
 
-GitHub Pages no formato INEMA.CLUB:
+GitHub Pages no formato ARCKHÉ AI:
 
 ```
 agentic-os-curso/
@@ -161,7 +161,7 @@ Identidade visual: dark, neon azul/ciano, painéis holográficos (já validada n
 |---|---|---|
 | 2 | Público-alvo | **#1 Empreendedores → #2 Consultores → #3 Técnicos** (a copy/tom seguem essa ordem; jovens/devs NÃO são o foco principal) |
 | 3 | Escopo de ferramentas | **Foco em Agentic OS** como conceito; Claude Code é a base, Codex e outros agentes também entram como kernel-agnóstico |
-| 1, 4–9 | Demais | OK conforme proposto (nome "Agentic OS — O Sistema Operacional do Trabalho com IA", 6 trilhas, método PRATO, INEMA.CLUB, projeto final = Agentic OS funcional + relatório semanal) |
+| 1, 4–9 | Demais | OK conforme proposto (nome "Agentic OS — O Sistema Operacional do Trabalho com IA", 6 trilhas, método PRATO, ARCKHÉ AI, projeto final = Agentic OS funcional + relatório semanal) |
 
 ### Implicação da decisão sobre público
 
@@ -205,7 +205,7 @@ Conteúdo: **213 449 chars / 6 287 linhas**. Não é material de marketing — �
 
 | Concorrente (US) | Curso do Nei (BR) |
 |---|---|
-| Vídeos YouTube + curso "vivo" recorrente | Curso estruturado em 6 trilhas, INEMA.CLUB |
+| Vídeos YouTube + curso "vivo" recorrente | Curso estruturado em 6 trilhas, ARCKHÉ AI |
 | Foco em Claude Code apenas | Kernel-agnóstico (Claude Code + Codex + outros) |
 | Inglês, persona americana (founder-coded) | Português, 3 personas brasileiras |
 | Vende skill `silver-platter` pronta | Ensina o aluno a CONSTRUIR a própria silver-platter |
@@ -287,11 +287,11 @@ Pesquisa confirmou: **nenhum curso BR opera no nível de abstração de OS aplic
 - Filipe Deschamps / curso.dev — dev generativo, não arquitetura agente
 - NoCode Startup, Imersão Builder — Claude Code como ferramenta, sem visão de OS
 
-**Espaço para ser a primeira referência brasileira de Agentic OS como disciplina de engenharia.** Alinhado ao funil: curso público (autoridade) → comunidade inema.vip → imersão high-ticket.
+**Espaço para ser a primeira referência brasileira de Agentic OS como disciplina de engenharia.** Alinhado ao funil: curso público (autoridade) → comunidade arckhe.vip → imersão high-ticket.
 
 ### 8.5 Estado do repo GitHub
 
-`https://github.com/inematds/agenticos` — **repo vazio** (só tem `.git`, nenhum commit). Começamos do zero, sem legado a preservar.
+`https://github.com/linnoff88-dev/arckhe-agenticos` — **repo vazio** (só tem `.git`, nenhum commit). Começamos do zero, sem legado a preservar.
 
 ---
 
@@ -299,7 +299,7 @@ Pesquisa confirmou: **nenhum curso BR opera no nível de abstração de OS aplic
 
 As 6 trilhas mantidas, agora com os gaps incorporados:
 
-| Trilha | Cor INEMA | Conteúdo refinado |
+| Trilha | Cor ARCKHÉ AI | Conteúdo refinado |
 |---|---|---|
 | **T1 — Fundamentos do Agentic OS** | emerald | Tese das camadas (com CLI = shell), Software 3.0 (Karpathy), jagged intelligence, 3 personas (Marco/Sally/Sana) já como ganchos |
 | **T2 — Camada de Identidade** | blue | CLAUDE.md, AGENTS.md (padrão multi-vendor), regras de escopo, governança como first-class citizen |
@@ -321,8 +321,8 @@ As 6 trilhas mantidas, agora com os gaps incorporados:
    - 1 módulo-piloto: `curso/trilha1/modulo-1-1.html` (Fundamentos — A tese das camadas)
 5. Nei valida o módulo-piloto
 6. Claude produz os ~36 módulos restantes (6 trilhas × 6 módulos mínimo) seguindo o padrão validado
-7. Publicação no GitHub Pages (repo `inematds/agenticos`)
-8. (Pendente) Definir domínio próprio ou usar `inematds.github.io/agenticos`
+7. Publicação no GitHub Pages (repo `linnoff88-dev/agenticos`)
+8. (Pendente) Definir domínio próprio ou usar `https://linnoff88-dev.github.io/arckhe-agenticos/agenticos`
 
 ---
 
@@ -361,7 +361,7 @@ As 6 trilhas mantidas, agora com os gaps incorporados:
 
 ## Fontes do conteúdo
 
-- `/home/nmaldaner/projetos/agenticos/doc/agenticOS.txt` (70k chars, transcrição completa da sessão original)
-- Imagens em `/home/nmaldaner/projetos/agenticos/doc/*.png` (identidade visual neon futurista)
-- Skill `formato-curso` (INEMA.CLUB design system)
+- `/home/nmaldaner/projetos/arckhe-agenticos/doc/agenticOS.txt` (70k chars, transcrição completa da sessão original)
+- Imagens em `/home/nmaldaner/projetos/arckhe-agenticos/doc/*.png` (identidade visual neon futurista)
+- Skill `formato-curso` (ARCKHÉ AI design system)
 - Pesquisa de mercado BR (Udemy, Hotmart, Sympla, NoCode Startup, Imersão Builder, Claude Academy)

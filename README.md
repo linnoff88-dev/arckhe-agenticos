@@ -1,8 +1,10 @@
+[![arckhe-agenticos — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agenticos/)
+
 # Agentic OS — O Sistema Operacional do Trabalho com IA
 
 > Enquanto todo mundo ensina Claude Code como ferramenta, este curso ensina Claude Code, Codex e os agentes do futuro como **sistema operacional**.
 
-Curso público gratuito do INEMA.CLUB. Do caos das ferramentas à arquitetura de agentes — alinhado com Karpathy (Software 3.0), Anthropic (Building Effective Agents, Context Engineering), MCP e A2A.
+Curso público gratuito do ARCKHÉ AI. Do caos das ferramentas à arquitetura de agentes — alinhado com Karpathy (Software 3.0), Anthropic (Building Effective Agents, Context Engineering), MCP e A2A.
 
 ## A tese
 
@@ -28,8 +30,8 @@ Curso público gratuito do INEMA.CLUB. Do caos das ferramentas à arquitetura de
 
 ## Como acessar
 
-Site: <https://inematds.github.io/agenticos/> *(GitHub Pages)*
-Comunidade: <https://inema.vip>
+Site: <https://linnoff88-dev.github.io/arckhe-agenticos/> *(GitHub Pages)*
+Comunidade: <https://arckhe.vip>
 
 ## Estrutura
 
@@ -49,7 +51,7 @@ agentic-os/
 
 ## Funil
 
-Curso público (autoridade) → Comunidade [inema.vip](https://inema.vip) → Imersão high-ticket sob convite.
+Curso público (autoridade) → Comunidade [arckhe.vip](https://arckhe.vip) → Imersão high-ticket sob convite.
 
 O foco aqui é **ensinar e dar a visão do caminho**.
 
@@ -59,4 +61,4 @@ Conteúdo aberto para estudo. Imagens próprias — uso comercial sob convite.
 
 ---
 
-INEMA.CLUB · 2026
+ARCKHÉ AI · 2026

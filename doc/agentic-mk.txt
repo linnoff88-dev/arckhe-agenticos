@@ -391,7 +391,7 @@ A partir disso, criamos imagens nesse padrão.
 O estilo que você preferiu foi:
 
 Fundo escuro ou preto profundo
-Com aparência cinematográfica ou de dashboard futurista.
+Com aparência carckhetográfica ou de dashboard futurista.
 
 Neon azul, ciano, verde e laranja
 Para destacar camadas, setas, ícones e textos principais.
@@ -3534,7 +3534,7 @@ A partir disso, criamos imagens nesse padrão.
 O estilo que você preferiu foi:
 
 Fundo escuro ou preto profundo
-Com aparência cinematográfica ou de dashboard futurista.
+Com aparência carckhetográfica ou de dashboard futurista.
 
 Neon azul, ciano, verde e laranja
 Para destacar camadas, setas, ícones e textos principais.
